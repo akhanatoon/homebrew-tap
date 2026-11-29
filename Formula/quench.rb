@@ -1,30 +1,30 @@
 class Quench < Formula
   desc "Warm-sandbox, diff-aware code verification CLI and MCP server for AI coding agents"
   homepage "https://github.com/akhanatoon/quench"
-  version "0.6.2"
+  version "0.6.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/akhanatoon/quench/releases/download/v0.6.2/quench_0.6.2_darwin_arm64.tar.gz"
-      sha256 "c3ac65843574fd094d3f63ab314fb7f588529eae723b06491f5d1486e71e2a17"
+      url "https://github.com/akhanatoon/quench/releases/download/v0.6.3/quench_0.6.3_darwin_arm64.tar.gz"
+      sha256 "5c280a6ecda8c54124e655499cab93164e01010ae757cc6d47e5912db03a42d6"
     end
 
     on_intel do
-      url "https://github.com/akhanatoon/quench/releases/download/v0.6.2/quench_0.6.2_darwin_amd64.tar.gz"
-      sha256 "f748347c35ba0831a4d34e5dd2800040c397672ba61c6b249095ee4027e508f6"
+      url "https://github.com/akhanatoon/quench/releases/download/v0.6.3/quench_0.6.3_darwin_amd64.tar.gz"
+      sha256 "69ea23bc503e34056aaa8a5280a56238cc8801cf1320c9cb2dde6462eccbf9a4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/akhanatoon/quench/releases/download/v0.6.2/quench_0.6.2_linux_arm64.tar.gz"
-      sha256 "97af5df3b8f0fabc230f5e4126f725eedd47417873da17526718671e1cb991a6"
+      url "https://github.com/akhanatoon/quench/releases/download/v0.6.3/quench_0.6.3_linux_arm64.tar.gz"
+      sha256 "3301379f3ac5cf08bb9c67daa36b207ffc53a4465f799b9e8ad3b161d7f827a0"
     end
 
     on_intel do
-      url "https://github.com/akhanatoon/quench/releases/download/v0.6.2/quench_0.6.2_linux_amd64.tar.gz"
-      sha256 "16441a9a535b8ebe5f297db1bc9a5fd81e6e0803afd61b41ac23daa6b5a05cdf"
+      url "https://github.com/akhanatoon/quench/releases/download/v0.6.3/quench_0.6.3_linux_amd64.tar.gz"
+      sha256 "90c8219e9c162d0408f57c98e12cd68d74323e8bdc6ec04a238f9e74c0f86acf"
     end
   end
 
